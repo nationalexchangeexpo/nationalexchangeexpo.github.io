@@ -181,7 +181,8 @@ window.ExpoData = {
       name: 'Delegate Experience',
       orgTitle: 'OCVP Delegate Service',
       structureNote: 'OC Delegate Service',
-      status: 'RECRUITING',
+      memberName: 'Plearnta'
+      status: 'FILLED',
       summary: 'Own delegate registration, inquiries, check-in, consultation matching, and post-event follow-up.',
       roles: [
         'Develop and manage the delegate registration and application process.',
