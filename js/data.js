@@ -5,7 +5,7 @@ window.ExpoData = {
   eventSubtitle: 'AIESEC International Experience Exhibition',
   aiesecLogoUrl: '',
   applyUrl: 'https://tally.so/r/jexvKE',
-  registerUrl: 'https://tally.so/r/jexvKE',
+  registerUrl: '',
   bookingUrl:
     'https://calendar.google.com/calendar/appointments/schedules/AcZssZ0jr2VVEusrqNiDFvkKr1WnaIXc9W78JNXHhjtBQz3zq2KPDbSCmMMi9Im7V7CFyc2XioPun5F2?gv=true',
   bookingLabel: 'Book a ChitChat with PotterSudlor ☕️',
