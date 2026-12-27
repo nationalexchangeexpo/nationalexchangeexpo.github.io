@@ -120,7 +120,7 @@ window.ExpoComponents = (() => {
                 ${icon('calendar')} <span>First Weekend, <strong>March 2027</strong></span>
               </div>
               <div class="hero-stat-pill">
-                ${icon('users')} <span>Target: <strong>150 Attendees</strong></span>
+                ${icon('users')} <span>Target: <strong>100 Attendees</strong></span>
               </div>
               <div class="hero-stat-pill">
                 ${icon('mapPin')} <span>Venue: <strong>TBC</strong></span>
