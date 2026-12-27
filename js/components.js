@@ -105,7 +105,7 @@ window.ExpoComponents = (() => {
 
             <div class="hero-actions">
               <a class="btn btn-white" href="${esc(data.registerUrl)}" target="_blank" rel="noopener noreferrer">
-                Register Now ${icon('arrowRight')}
+                Register Now ยังไม่เปิดนะคับ ${icon('arrowRight')}
               </a>
               <a class="btn btn-glass-dark" href="#teams">
                 Explore OC Teams ${icon('users')}
@@ -373,7 +373,7 @@ window.ExpoComponents = (() => {
                 </p>
               </div>
               <a class="btn btn-white" href="${esc(data.applyUrl)}" target="_blank" rel="noopener noreferrer">
-                Apply for OC / CC ${icon('external')}
+                Apply for OC ${icon('external')}
               </a>
             </div>
           </div>
