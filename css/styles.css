@@ -1603,6 +1603,16 @@ svg {
   border: 1px solid rgba(3, 126, 243, 0.14);
 }
 
+.org-node strong .org-status-filled,
+.org-node small .org-status-filled {
+  color: var(--orange-700);
+}
+
+.org-node strong .org-status-recruiting,
+.org-node small .org-status-recruiting {
+  color: var(--blue-700);
+}
+
 .org-mkt-box {
   max-width: 780px;
   margin: 0 auto;

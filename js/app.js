@@ -244,9 +244,10 @@
       </div>
     `;
 
-    const isFilled = team.status === 'FILLED';
-    modalFoot.classList.toggle('is-hidden', isFilled);
-    modalFoot.innerHTML = isFilled
+    const hasOpenPosition =
+      team.ocvpStatus === 'RECRUITING' || team.ocStatus === 'RECRUITING';
+    modalFoot.classList.toggle('is-hidden', !hasOpenPosition);
+    modalFoot.innerHTML = !hasOpenPosition
       ? ''
       : `
           <span style="font-size:0.84rem;color:#5d7a96;">Ready to join this team?</span>

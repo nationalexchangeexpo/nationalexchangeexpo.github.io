@@ -312,12 +312,14 @@ window.ExpoComponents = (() => {
               <p>${esc(team.summary)}</p>
               <div class="team-meta-chips">
                 <span class="meta-chip">${esc(team.orgTitle)}</span>
-                <span class="meta-chip ${team.status === 'FILLED' ? 'meta-chip-filled' : 'meta-chip-recruiting'}">
-                  ${esc(team.status)}
+                <span class="meta-chip ${team.ocvpStatus === 'FILLED' ? 'meta-chip-filled' : 'meta-chip-recruiting'}">
+                  ${esc(team.ocvpStatus)}
                 </span>
-                ${team.ocPositionsAvailable
+                ${team.ocStatus
                   ? `<span class="meta-chip">${esc(team.structureNote)}</span>
-                     <span class="meta-chip meta-chip-recruiting">RECRUITING (${team.ocPositionsAvailable} positions)</span>`
+                     <span class="meta-chip ${team.ocStatus === 'FILLED' ? 'meta-chip-filled' : 'meta-chip-recruiting'}">
+                       ${esc(team.ocStatus)} (${team.ocPositionsAvailable} positions)
+                     </span>`
                   : ''}
               </div>
             </div>
@@ -332,14 +334,10 @@ window.ExpoComponents = (() => {
 
     const opTeams = data.teams.filter((t) => t.group === 'Operation Team');
     const mktTeams = data.teams.filter((t) => t.group === 'Marketing Team');
-    const renderOrgStatus = (team) => `
-      <div class="org-member-status">
-        ${team.memberName ? `<strong class="org-member-name">${esc(team.memberName)}</strong>` : ''}
-        <span class="org-status ${team.status === 'FILLED' ? 'org-status-filled' : 'org-status-recruiting'}">
-          ${esc(team.status)}
-        </span>
-      </div>
-    `;
+    const renderOrgMember = (team) =>
+      team.memberName
+        ? `<div class="org-member-status"><strong class="org-member-name">${esc(team.memberName)}</strong></div>`
+        : '';
 
     return `
       <section class="section" id="teams">
@@ -400,11 +398,19 @@ window.ExpoComponents = (() => {
                   (t) => `
                     <button type="button" class="org-node" data-open-team="${esc(t.id)}">
                       <small>OCVP</small>
-                      <strong>${esc(t.orgTitle)}</strong>
+                      <strong>
+                        ${esc(t.orgTitle)}
+                        <span class="org-status ${t.ocvpStatus === 'FILLED' ? 'org-status-filled' : 'org-status-recruiting'}">
+                          ${esc(t.ocvpStatus)}
+                        </span>
+                      </strong>
                       <div class="org-sub-pills">
                         <span class="org-sub-pill">${esc(t.structureNote)}</span>
+                        <span class="org-status ${t.ocStatus === 'FILLED' ? 'org-status-filled' : 'org-status-recruiting'}">
+                          ${esc(t.ocStatus)} (${t.ocPositionsAvailable} positions)
+                        </span>
                       </div>
-                      ${renderOrgStatus(t)}
+                      ${renderOrgMember(t)}
                     </button>
                   `
                 )
@@ -417,12 +423,16 @@ window.ExpoComponents = (() => {
                 .map(
                   (t) => `
                     <button type="button" class="org-node org-node-mkt" data-open-team="${esc(t.id)}">
-                      <small>${esc(t.orgTitle)}</small>
+                      <small>
+                        ${esc(t.orgTitle)}
+                        <span class="org-status ${t.ocvpStatus === 'FILLED' ? 'org-status-filled' : 'org-status-recruiting'}">
+                          ${esc(t.ocvpStatus)}
+                        </span>
+                      </small>
                       <strong>${esc(t.structureNote)}</strong>
                       <div class="org-sub-pills">
                         <span class="org-sub-pill">Tap to view Roles &amp; KPIs</span>
                       </div>
-                      ${renderOrgStatus(t)}
                     </button>
                   `
                 )

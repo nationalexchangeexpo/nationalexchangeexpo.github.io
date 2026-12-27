@@ -91,7 +91,8 @@ window.ExpoData = {
       orgTitle: 'OCVP Program',
       structureNote: 'OC Program',
       memberName: 'Funfueng',
-      status: 'FILLED',
+      ocvpStatus: 'FILLED',
+      ocStatus: 'RECRUITING',
       ocPositionsAvailable: 2,
       summary: 'Design the event concept, main stage agenda, special activities, and overall delegate journey.',
       roles: [
@@ -120,7 +121,8 @@ window.ExpoData = {
       orgTitle: 'OCVP F&L',
       structureNote: 'OC F&L',
       memberName: 'Namwan',
-      status: 'FILLED',
+      ocvpStatus: 'FILLED',
+      ocStatus: 'RECRUITING',
       ocPositionsAvailable: 2,
       summary: 'Manage project budgets, cash flow, sponsorships, financial reporting, and meeting documentation.',
       roles: [
@@ -155,7 +157,8 @@ window.ExpoData = {
       name: 'Logistics',
       orgTitle: 'OCVP Logistics',
       structureNote: 'OC Logistics',
-      status: 'RECRUITING',
+      ocvpStatus: 'RECRUITING',
+      ocStatus: 'RECRUITING',
       ocPositionsAvailable: 2,
       summary: 'Secure the venue, map booth layouts, prepare equipment, and run smooth on-site operations.',
       roles: [
@@ -185,7 +188,8 @@ window.ExpoData = {
       orgTitle: 'OCVP Delegate Service',
       structureNote: 'OC Delegate Service',
       memberName: 'Plearnta',
-      status: 'FILLED',
+      ocvpStatus: 'FILLED',
+      ocStatus: 'RECRUITING',
       ocPositionsAvailable: 2,
       summary: 'Own delegate registration, inquiries, check-in, consultation matching, and post-event follow-up.',
       roles: [
@@ -222,7 +226,7 @@ window.ExpoData = {
       name: 'OCVP Marketing – Communication & Campaign',
       orgTitle: 'OCVP Marketing',
       structureNote: 'Communication & Campaign',
-      status: 'RECRUITING',
+      ocvpStatus: 'RECRUITING',
       summary:
         'Plan marketing communications, manage social media, run promotional campaigns, and track delegate leads.',
       roles: [
@@ -250,7 +254,7 @@ window.ExpoData = {
       name: 'OCVP Marketing – Creative & Media Production',
       orgTitle: 'OCVP Marketing',
       structureNote: 'Creative & Media Production',
-      status: 'RECRUITING',
+      ocvpStatus: 'RECRUITING',
       summary:
         'Lead creative direction, visual branding, graphic design, photo & video production, and promotional materials.',
       roles: [
