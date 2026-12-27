@@ -92,6 +92,7 @@ window.ExpoData = {
       structureNote: 'OC Program',
       memberName: 'Funfueng',
       status: 'FILLED',
+      ocPositionsAvailable: 2,
       summary: 'Design the event concept, main stage agenda, special activities, and overall delegate journey.',
       roles: [
         'Research themes and relevant topics for special agenda development.',
@@ -120,6 +121,7 @@ window.ExpoData = {
       structureNote: 'OC F&L',
       memberName: 'Namwan',
       status: 'FILLED',
+      ocPositionsAvailable: 2,
       summary: 'Manage project budgets, cash flow, sponsorships, financial reporting, and meeting documentation.',
       roles: [
         'Develop and manage the project budget plan.',
@@ -154,6 +156,7 @@ window.ExpoData = {
       orgTitle: 'OCVP Logistics',
       structureNote: 'OC Logistics',
       status: 'RECRUITING',
+      ocPositionsAvailable: 2,
       summary: 'Secure the venue, map booth layouts, prepare equipment, and run smooth on-site operations.',
       roles: [
         'Identify and secure suitable event venues.',
@@ -183,6 +186,7 @@ window.ExpoData = {
       structureNote: 'OC Delegate Service',
       memberName: 'Plearnta',
       status: 'FILLED',
+      ocPositionsAvailable: 2,
       summary: 'Own delegate registration, inquiries, check-in, consultation matching, and post-event follow-up.',
       roles: [
         'Develop and manage the delegate registration and application process.',

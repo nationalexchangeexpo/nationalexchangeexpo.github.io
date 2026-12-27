@@ -312,10 +312,13 @@ window.ExpoComponents = (() => {
               <p>${esc(team.summary)}</p>
               <div class="team-meta-chips">
                 <span class="meta-chip">${esc(team.orgTitle)}</span>
-                <span class="meta-chip">${esc(team.structureNote)}</span>
                 <span class="meta-chip ${team.status === 'FILLED' ? 'meta-chip-filled' : 'meta-chip-recruiting'}">
                   ${esc(team.status)}
                 </span>
+                ${team.ocPositionsAvailable
+                  ? `<span class="meta-chip">${esc(team.structureNote)}</span>
+                     <span class="meta-chip meta-chip-recruiting">RECRUITING (${team.ocPositionsAvailable} positions)</span>`
+                  : ''}
               </div>
             </div>
 
