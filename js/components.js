@@ -89,7 +89,7 @@ window.ExpoComponents = (() => {
           <div>
             <div class="hero-badge">
               <span class="live-dot"></span>
-              AIESEC · OC Recruitment Open
+              AIESEC · 3 OC Positions Open
             </div>
 
             <h1 class="hero-title">
@@ -156,7 +156,7 @@ window.ExpoComponents = (() => {
 
             <div class="hero-floating-chip bottom">
               <span class="hero-floating-icon">${icon('users')}</span>
-              <span>6 OC Roles Hiring</span>
+              <span>3 OC Roles Hiring</span>
             </div>
           </div>
         </div>
@@ -313,6 +313,9 @@ window.ExpoComponents = (() => {
               <div class="team-meta-chips">
                 <span class="meta-chip">${esc(team.orgTitle)}</span>
                 <span class="meta-chip">${esc(team.structureNote)}</span>
+                <span class="meta-chip ${team.status === 'FILLED' ? 'meta-chip-filled' : 'meta-chip-recruiting'}">
+                  ${esc(team.status)}
+                </span>
               </div>
             </div>
 
@@ -342,7 +345,7 @@ window.ExpoComponents = (() => {
             <span class="eyebrow"><span class="dot"></span> Find Your Team</span>
             <h2 class="section-title">People Behind <span class="gradient-text">the Experience</span></h2>
             <p class="section-subtitle">
-              Tap any OC role to pop open its full responsibilities, KPIs, and working conditions—then apply directly.
+              OCVP Program, Finance & Legality และ Delegate Experience filled แล้ว ยกเว้น OCVP Logistics ยังเปิดรับ — ทีม Marketing ก็ยังเปิดรับทั้ง Communication & Campaign และ Creative & Media Production ครับ
             </p>
           </div>
 
@@ -658,7 +661,7 @@ window.ExpoComponents = (() => {
             </button>
           </div>
           <div class="modal-body" id="teamModalBody"></div>
-          <div class="modal-foot">
+          <div class="modal-foot" id="teamModalFoot">
             <span style="font-size:0.84rem;color:#5d7a96;">Ready to join this team?</span>
             <a class="btn btn-primary" href="${esc(data.applyUrl)}" target="_blank" rel="noopener noreferrer">
               Apply for OC / CC ${icon('external')}

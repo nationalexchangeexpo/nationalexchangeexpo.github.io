@@ -211,6 +211,7 @@
   const modalMeta = document.getElementById('teamModalMeta');
   const modalBody = document.getElementById('teamModalBody');
   const modalClose = document.getElementById('teamModalClose');
+  const modalFoot = document.getElementById('teamModalFoot');
 
   function openTeamModal(teamId) {
     const team = data.teams.find((t) => t.id === teamId);
@@ -242,6 +243,17 @@
         </div>
       </div>
     `;
+
+    const isFilled = team.status === 'FILLED';
+    modalFoot.classList.toggle('is-hidden', isFilled);
+    modalFoot.innerHTML = isFilled
+      ? ''
+      : `
+          <span style="font-size:0.84rem;color:#5d7a96;">Ready to join this team?</span>
+          <a class="btn btn-primary" href="${C.esc(data.applyUrl)}" target="_blank" rel="noopener noreferrer">
+            Apply for OC / CC ${C.icon('external')}
+          </a>
+        `;
 
     modal.classList.add('open');
     modal.setAttribute('aria-hidden', 'false');

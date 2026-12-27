@@ -1386,6 +1386,18 @@ svg {
   border: 1px solid rgba(3, 126, 243, 0.14);
 }
 
+.meta-chip-filled {
+  background: var(--orange-100);
+  color: var(--orange-700);
+  border-color: rgba(154, 77, 0, 0.2);
+}
+
+.meta-chip-recruiting {
+  background: var(--ice-100);
+  color: var(--blue-700);
+  border-color: rgba(3, 126, 243, 0.14);
+}
+
 .team-card-action {
   display: inline-flex;
   align-items: center;
